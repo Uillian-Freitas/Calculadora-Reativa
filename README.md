@@ -1,38 +1,114 @@
-# calculadora-reativa
+### 🧪 Calculadora Reativa com Vue.js
 
-This template should help get you started developing with Vue 3 in Vite.
+Este projeto foi desenvolvido como **exercício prático** para treinar os conceitos fundamentais de **reatividade no Vue 3**.
 
-## Recommended IDE Setup
+Diferente de uma calculadora tradicional baseada em cliques, aqui o objetivo é demonstrar como o Vue reage automaticamente às mudanças de estado, recalculando o resultado em tempo real conforme o usuário digita.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+---
 
-## Recommended Browser Setup
+## 🚀 Tecnologias utilizadas
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+* Vue 3 (Composition API)
+* Vite
+* JavaScript
+* HTML + CSS básico
 
-## Customize configuration
+---
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## 🎯 Objetivo do Exercício
 
-## Project Setup
+Praticar os conceitos centrais do Vue:
 
-```sh
+✔ `reactive()` → criação de estado reativo
+✔ `v-model` → ligação bidirecional entre input e estado
+✔ `computed()` → cálculo automático derivado do estado
+✔ Atualização automática da interface (**sem eventos manuais**)
+
+---
+
+## ⚙️ Como funciona
+
+O usuário informa:
+
+* Um número no primeiro campo
+* Escolhe a operação matemática no `<select>`
+* Informa o segundo número
+
+O Vue detecta qualquer alteração nesses valores e:
+
+> recalcula o resultado automaticamente, sem precisar clicar em botão.
+
+---
+
+## 📂 Estrutura do Projeto
+
+```
+src/
+ ├── App.vue
+ └── main.js
+```
+
+Este projeto é propositalmente simples para focar apenas na mecânica da reatividade.
+
+---
+
+## 🧠 Exemplo de comportamento reativo
+
+Ao digitar:
+
+```
+valor1 = 10
+operacao = *
+valor2 = 5
+```
+
+O resultado **aparece instantaneamente**:
+
+```
+Resultado: 50
+```
+
+Sem submit, sem botão, sem função chamada manualmente.
+
+---
+
+## 📦 Como rodar o projeto
+
+Instale as dependências:
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+Execute o servidor de desenvolvimento:
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+Abra no navegador:
 
-```sh
-npm run build
+```
+http://localhost:5173
+```
+
+---
+
+## 📌 Finalidade
+
+Este projeto não é voltado para UI ou portfólio visual.
+
+Ele foi criado exclusivamente para:
+
+* Fixar a lógica reativa do Vue
+* Entender a diferença entre programação imperativa e declarativa
+* Servir como base para aplicações mais complexas
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Uillian De Freitas**
+Estudante de Desenvolvimento **Full Stack JavaScript** pela EBAC.
+
 ```
